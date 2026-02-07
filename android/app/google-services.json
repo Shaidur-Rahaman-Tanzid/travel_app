@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545543046482",
+    "project_id": "travel-88c9e",
+    "storage_bucket": "travel-88c9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545543046482:android:b8bf22200f74be691d268b",
+        "android_client_info": {
+          "package_name": "com.example.travel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbxNbh6ELVCktMScULm6EEq-Q6BD9nD8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
